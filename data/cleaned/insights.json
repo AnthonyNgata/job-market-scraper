@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-11-29T15:35:35.646968+00:00",
-  "total_listings": 15,
-  "unique_companies": 13,
-  "remote_listings": 15,
-  "listings_with_skills": 10,
+  "generated_at": "2026-11-30T19:16:37.400223+00:00",
+  "total_listings": 14,
+  "unique_companies": 12,
+  "remote_listings": 14,
+  "listings_with_skills": 9,
   "top_5_skills": [
     {
       "skill": "Machine Learning",
-      "job_count": 6,
-      "pct_of_listings": 40.0
+      "job_count": 5,
+      "pct_of_listings": 35.7
     },
     {
       "skill": "JavaScript",
-      "job_count": 5,
-      "pct_of_listings": 33.3
+      "job_count": 4,
+      "pct_of_listings": 28.6
     },
     {
       "skill": "React",
-      "job_count": 4,
-      "pct_of_listings": 26.7
+      "job_count": 3,
+      "pct_of_listings": 21.4
+    },
+    {
+      "skill": "Azure",
+      "job_count": 3,
+      "pct_of_listings": 21.4
     },
     {
       "skill": "Git",
-      "job_count": 3,
-      "pct_of_listings": 20.0
-    },
-    {
-      "skill": "AWS",
-      "job_count": 3,
-      "pct_of_listings": 20.0
+      "job_count": 2,
+      "pct_of_listings": 14.3
     }
   ],
   "salary_coverage": {
-    "listings_with_salary": 8,
-    "median_min_salary": 38500.0
+    "listings_with_salary": 7,
+    "median_min_salary": 52000.0
   },
   "top_locations": {
-    "Worldwide": 6,
+    "Worldwide": 5,
     "USA": 3,
     "LATAM, Europe, USA, Canada, APAC": 2,
     "Europe, EMEA, Germany, European timezones": 1,
