@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:39:40.716406+00:00",
+  "generated_at": "2026-12-06T15:41:34.594657+00:00",
   "total_listings": 14,
   "unique_companies": 12,
   "remote_listings": 14,
@@ -32,12 +32,12 @@
     }
   ],
   "salary_coverage": {
-    "listings_with_salary": 8,
-    "median_min_salary": 38500.0
+    "listings_with_salary": 7,
+    "median_min_salary": 52000.0
   },
   "top_locations": {
-    "Worldwide": 5,
-    "USA": 3,
+    "Worldwide": 6,
+    "USA": 2,
     "LATAM, Europe, USA, Canada, APAC": 2,
     "Europe, EMEA, Germany, European timezones": 1,
     "Americas, LATAM, Canada, USA timezones": 1
