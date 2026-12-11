@@ -10,7 +10,7 @@
     "skills": [],
     "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-10T22:48:56.513484+00:00",
+    "scraped_at": "2026-12-11T23:33:48.513785+00:00",
     "skill_tags_raw": [
       "CRM",
       "google sheets",
@@ -38,7 +38,7 @@
     ],
     "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-10T22:48:56.513484+00:00",
+    "scraped_at": "2026-12-11T23:33:48.513785+00:00",
     "skill_tags_raw": [
       "azure",
       "cisco",
@@ -72,7 +72,7 @@
     "skills": [],
     "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-10T22:48:56.513484+00:00",
+    "scraped_at": "2026-12-11T23:33:48.513785+00:00",
     "skill_tags_raw": [
       "healthcare",
       "insurance",
@@ -96,7 +96,7 @@
     "skills": [],
     "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-10T22:48:56.513484+00:00",
+    "scraped_at": "2026-12-11T23:33:48.513785+00:00",
     "skill_tags_raw": [
       "REST",
       "Writing"
@@ -121,7 +121,7 @@
     ],
     "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-10T22:48:56.513484+00:00",
+    "scraped_at": "2026-12-11T23:33:48.513785+00:00",
     "skill_tags_raw": [
       "accounting",
       "excel",
@@ -161,7 +161,7 @@
     ],
     "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-10T22:48:56.513484+00:00",
+    "scraped_at": "2026-12-11T23:33:48.513785+00:00",
     "skill_tags_raw": [
       "admin",
       "api",
@@ -212,7 +212,7 @@
     ],
     "url": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-10T22:48:56.513484+00:00",
+    "scraped_at": "2026-12-11T23:33:48.513785+00:00",
     "skill_tags_raw": [
       "api",
       "CSS",
@@ -241,7 +241,7 @@
     "skills": [],
     "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-10T22:48:56.513484+00:00",
+    "scraped_at": "2026-12-11T23:33:48.513785+00:00",
     "skill_tags_raw": [
       "fullstack",
       "wordpress",
@@ -269,7 +269,7 @@
     ],
     "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-10T22:48:56.513484+00:00",
+    "scraped_at": "2026-12-11T23:33:48.513785+00:00",
     "skill_tags_raw": [
       "android",
       "ios",
@@ -307,7 +307,7 @@
     ],
     "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-10T22:48:56.513484+00:00",
+    "scraped_at": "2026-12-11T23:33:48.513785+00:00",
     "skill_tags_raw": [
       "api",
       "CSS",
@@ -357,7 +357,7 @@
     ],
     "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-10T22:48:56.513484+00:00",
+    "scraped_at": "2026-12-11T23:33:48.513785+00:00",
     "skill_tags_raw": [
       "CSS",
       "excel",
@@ -414,7 +414,7 @@
     ],
     "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-10T22:48:56.513484+00:00",
+    "scraped_at": "2026-12-11T23:33:48.513785+00:00",
     "skill_tags_raw": [
       ".Net",
       "android",
@@ -475,34 +475,6 @@
     "skills_joined": "AWS, Apache Airflow, Azure, GCP, Go, Java, JavaScript, Machine Learning, Node.js, Python, React, SQL, Scala, Snowflake, TypeScript"
   },
   {
-    "job_id": "remotive-2091171",
-    "job_title": "Customer Service Representative",
-    "company": "ShyftOff",
-    "location": "USA",
-    "salary_raw": "$14 - $20/hour",
-    "posted_raw": "2026-11-11T09:11:58",
-    "description": "Work From Home. Pick Your Schedule. Get Paid Weekly. Welcome to ShyftOff! Tired of traditional jobs that expect you to build your life around a fixed schedule? At ShyftOff, we believe work should fit into your life, not the other way around! We're changing the way customer service works by connecting independent professionals with exciting opportunities to support established businesses, all from the comfort of home. Whether you're looking to earn extra income, take greater control of your schedule, or explore a flexible remote opportunity, ShyftOff gives you the freedom to work differently. Why Choose ShyftOff? No commute. No traditional fixed schedule. More flexibility. More control. 100% Remote: Forget the commute! Work from the comfort of your own home. Weekly Pay: Get paid every week for eligible completed work. You Make Your Schedule: Choose available shifts that fit your lifestyle. Work when opportunities align with your availability. Earn $14-$20 Per Hour: Competitive campaign pay with opportunities to increase your earnings based on program and eligibility. Important: Applications will only be considered if you apply on the ShyftOff website at https://www.shyftoff.com/agents The Role As an independent agent, you take inbound calls for ShyftOff client programs and help customers answer questions, resolve issues, and get what they need. After you join, you choose which programs to apply for based on your qualifications and availability. One of our newest programs…",
-    "skills": [],
-    "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
-    "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-10T22:48:56.513484+00:00",
-    "skill_tags_raw": [
-      "video",
-      "healthcare",
-      "retail",
-      "onboarding",
-      "financial services",
-      "insurance",
-      "Customer Service"
-    ],
-    "is_remote": true,
-    "has_skills": false,
-    "salary_min": null,
-    "salary_max": null,
-    "skill_count": 0,
-    "skills_joined": ""
-  },
-  {
     "job_id": "remotive-2091136",
     "job_title": "Senior React Full-stack Developer",
     "company": "Lemon.io",
@@ -526,7 +498,7 @@
     ],
     "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-10T22:48:56.513484+00:00",
+    "scraped_at": "2026-12-11T23:33:48.513785+00:00",
     "skill_tags_raw": [
       ".Net",
       "android",
