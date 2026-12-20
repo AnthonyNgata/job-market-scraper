@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-19T12:12:33.349081+00:00",
-  "total_listings": 13,
-  "unique_companies": 12,
-  "remote_listings": 13,
-  "listings_with_skills": 8,
+  "generated_at": "2026-12-20T12:20:52.330241+00:00",
+  "total_listings": 14,
+  "unique_companies": 13,
+  "remote_listings": 14,
+  "listings_with_skills": 9,
   "top_5_skills": [
     {
       "skill": "Machine Learning",
+      "job_count": 5,
+      "pct_of_listings": 35.7
+    },
+    {
+      "skill": "JavaScript",
       "job_count": 4,
-      "pct_of_listings": 30.8
+      "pct_of_listings": 28.6
+    },
+    {
+      "skill": "React",
+      "job_count": 3,
+      "pct_of_listings": 21.4
     },
     {
       "skill": "Git",
       "job_count": 3,
-      "pct_of_listings": 23.1
+      "pct_of_listings": 21.4
     },
     {
-      "skill": "JavaScript",
-      "job_count": 3,
-      "pct_of_listings": 23.1
-    },
-    {
-      "skill": "Docker",
+      "skill": "AWS",
       "job_count": 2,
-      "pct_of_listings": 15.4
-    },
-    {
-      "skill": "MySQL",
-      "job_count": 2,
-      "pct_of_listings": 15.4
+      "pct_of_listings": 14.3
     }
   ],
   "salary_coverage": {
@@ -38,8 +38,8 @@
   "top_locations": {
     "Worldwide": 6,
     "USA": 4,
+    "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)": 1,
     "USA, Canada, USA timezones": 1,
-    "Europe, EMEA, Germany, European timezones": 1,
-    "Americas, LATAM, Canada, USA timezones": 1
+    "Europe, EMEA, Germany, European timezones": 1
   }
 }
