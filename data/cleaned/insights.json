@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-30T14:22:21.331206+00:00",
-  "total_listings": 10,
-  "unique_companies": 9,
-  "remote_listings": 10,
-  "listings_with_skills": 6,
+  "generated_at": "2026-12-31T14:34:58.832429+00:00",
+  "total_listings": 9,
+  "unique_companies": 8,
+  "remote_listings": 9,
+  "listings_with_skills": 5,
   "top_5_skills": [
     {
       "skill": "Machine Learning",
-      "job_count": 3,
-      "pct_of_listings": 30.0
+      "job_count": 2,
+      "pct_of_listings": 22.2
     },
     {
       "skill": "Git",
-      "job_count": 3,
-      "pct_of_listings": 30.0
-    },
-    {
-      "skill": "Docker",
       "job_count": 2,
-      "pct_of_listings": 20.0
-    },
-    {
-      "skill": "JavaScript",
-      "job_count": 2,
-      "pct_of_listings": 20.0
+      "pct_of_listings": 22.2
     },
     {
       "skill": "MySQL",
       "job_count": 2,
-      "pct_of_listings": 20.0
+      "pct_of_listings": 22.2
+    },
+    {
+      "skill": "Excel",
+      "job_count": 2,
+      "pct_of_listings": 22.2
+    },
+    {
+      "skill": "SQL",
+      "job_count": 1,
+      "pct_of_listings": 11.1
     }
   ],
   "salary_coverage": {
-    "listings_with_salary": 7,
-    "median_min_salary": 25000.0
+    "listings_with_salary": 6,
+    "median_min_salary": 38500.0
   },
   "top_locations": {
-    "Worldwide": 6,
+    "Worldwide": 5,
     "USA": 3,
     "USA, Canada, USA timezones": 1
   }

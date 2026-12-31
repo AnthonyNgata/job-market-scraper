@@ -13,7 +13,7 @@
     ],
     "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-30T14:22:21.286608+00:00",
+    "scraped_at": "2026-12-31T14:34:58.779341+00:00",
     "skill_tags_raw": [
       "accounting",
       "go",
@@ -61,7 +61,7 @@
     ],
     "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-30T14:22:21.286608+00:00",
+    "scraped_at": "2026-12-31T14:34:58.779341+00:00",
     "skill_tags_raw": [
       "api",
       "CSS",
@@ -111,7 +111,7 @@
     ],
     "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-30T14:22:21.286608+00:00",
+    "scraped_at": "2026-12-31T14:34:58.779341+00:00",
     "skill_tags_raw": [
       "CSS",
       "excel",
@@ -152,7 +152,7 @@
     "skills": [],
     "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-30T14:22:21.286608+00:00",
+    "scraped_at": "2026-12-31T14:34:58.779341+00:00",
     "skill_tags_raw": [
       "video",
       "healthcare",
@@ -180,7 +180,7 @@
     "skills": [],
     "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-30T14:22:21.286608+00:00",
+    "scraped_at": "2026-12-31T14:34:58.779341+00:00",
     "skill_tags_raw": [
       "CRM",
       "google sheets",
@@ -208,7 +208,7 @@
     ],
     "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-30T14:22:21.286608+00:00",
+    "scraped_at": "2026-12-31T14:34:58.779341+00:00",
     "skill_tags_raw": [
       "azure",
       "cisco",
@@ -242,7 +242,7 @@
     "skills": [],
     "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-30T14:22:21.286608+00:00",
+    "scraped_at": "2026-12-31T14:34:58.779341+00:00",
     "skill_tags_raw": [
       "healthcare",
       "insurance",
@@ -266,7 +266,7 @@
     "skills": [],
     "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-30T14:22:21.286608+00:00",
+    "scraped_at": "2026-12-31T14:34:58.779341+00:00",
     "skill_tags_raw": [
       "REST",
       "Writing"
@@ -291,7 +291,7 @@
     ],
     "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
     "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-30T14:22:21.286608+00:00",
+    "scraped_at": "2026-12-31T14:34:58.779341+00:00",
     "skill_tags_raw": [
       "accounting",
       "excel",
@@ -311,62 +311,5 @@
     "salary_max": 35000.0,
     "skill_count": 1,
     "skills_joined": "Excel"
-  },
-  {
-    "job_id": "remotive-2091165",
-    "job_title": "Full-Stack Developer",
-    "company": "Fluence International, Inc.",
-    "location": "Worldwide",
-    "salary_raw": "$3.5k–$5k/month",
-    "posted_raw": "2026-11-29T18:56:57",
-    "description": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design Lead to turn product requirements into robust, secure, and well-documented applications, as well as maintain existing ones. What you’ll do Build and maintain full-stack web applications using React and Next.js . Architect reliable, performant backends and APIs; familiarity with AWS (Lambda, ECS/Fargate, API Gateway, RDS/DynamoDB, S3, CloudFront, Cognito, etc.) is important. AWS Bedrock and AWS CloudTrail experience is a plus. Implement secure authentication, authorization, and role-based access for clinician, admin, and other user workflows. Design data models and flows with privacy, auditability, and regulatory considerations in mind. Integrate with internal and external APIs and third-party services used in our B2B stack. Experience with LLM/AI features in production (guardrails, logging, security considerations). Implement logging, monitor performance, and ship production-quality code. Datadog and Sentry experience is a plus. Collaborate directly with the Senior AI & Design Lead for clear ownership, feedback, and iteration. Maintain clear documentation of architecture, decisions, and interfaces for internal teams. (Bonus) Use Convex or similar BaaS / serverless data platforms for rapid product…",
-    "skills": [
-      "AWS",
-      "Docker",
-      "Git",
-      "JavaScript",
-      "Machine Learning",
-      "React",
-      "TypeScript"
-    ],
-    "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-    "source_url": "https://remotive.com/api/remote-jobs",
-    "scraped_at": "2026-12-30T14:22:21.286608+00:00",
-    "skill_tags_raw": [
-      "admin",
-      "api",
-      "AWS",
-      "backend",
-      "cloud",
-      "docker",
-      "frontend",
-      "fullstack",
-      "javascript",
-      "react",
-      "security",
-      "UI/UX",
-      "AI/ML",
-      "automation",
-      "documentation",
-      "healthcare",
-      "Typescript",
-      "web applications",
-      "SOLID",
-      "JSON",
-      "serverless",
-      "next.js",
-      "github",
-      "REST",
-      "mental health",
-      "BaaS",
-      "datadog",
-      "Software Development"
-    ],
-    "is_remote": true,
-    "has_skills": true,
-    "salary_min": 3500.0,
-    "salary_max": 5000.0,
-    "skill_count": 7,
-    "skills_joined": "AWS, Docker, Git, JavaScript, Machine Learning, React, TypeScript"
   }
 ]
